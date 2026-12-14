@@ -73,8 +73,8 @@
 **✨ 更多项目**
 
 - 📖 [**Lacuna**](https://github.com/WizardHeHeJun/Lacuna) — 半生成式叙事引擎：作者写骨架，LLM 在边界内填补留白，玩家选择决定填法
-- 🧠 [**ai-harness**](https://github.com/WizardHeHeJun/ai-harness) — 五层 Claude Code AI Harness（多 Agent + 记忆系统脚手架）
-- 🎛️ [**dsh-obs-mcp**](https://github.com/WizardHeHeJun/dsh-obs-mcp) · 🎭 [**dsh-vts-mcp**](https://github.com/WizardHeHeJun/dsh-vts-mcp) — OBS Studio / VTube Studio 的 MCP 服务端，分别封装 73 / 15 个工具
+- 🎨 [**dsh-blender-mcp**](https://github.com/WizardHeHeJun/dsh-blender-mcp) — 让 DeepSeek Harness 一条命令接上 Blender（MCP 插件 + 只读体检工具）
+- 🧩 [**kimi-code-acp**](https://github.com/WizardHeHeJun/kimi-code-acp) · [**zcode-acp**](https://github.com/WizardHeHeJun/zcode-acp) — 把本地 Kimi Code / ZCode CLI 接进 Cindy 的 ACP v1 执行引擎插件
 - 📋 [**feishu-doc-monitor**](https://github.com/WizardHeHeJun/feishu-doc-monitor) — 飞书 Wiki 子树变更监控：DFS + SQLite 基线 diff + 三渠道通知
 - 🌐 [**WizardHeHeJun.github.io**](https://github.com/WizardHeHeJun/WizardHeHeJun.github.io) — 这个博客的源码：二次元玻璃风 · Astro 6 · Pagefind 搜索
 - ✨ [**Stardus**](https://github.com/WizardHeHeJun/Stardus) — 基于 Astro 6 的博客模板
