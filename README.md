@@ -2,7 +2,7 @@
 <!-- 配色取自博客：粉 #FF5D8F · 水蓝 #66CCFF · 紫 #7C5CFF -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:FF5D8F,100:66CCFF&text=WizardHeHeJun&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=WizardryLaw_%E5%91%B5%E5%91%B5%E5%90%9BHJ" alt="WizardHeHeJun" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:FF5D8F,100:66CCFF&text=WizardHeHeJun&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=WizardryLaw_%E5%91%B5%E5%91%B5%E5%90%9BHJ&descSize=20&descAlignY=60&descAlign=50" alt="WizardHeHeJun" width="100%" />
 </p>
 
 <p align="center">
