@@ -114,18 +114,6 @@
   </picture>
 </p>
 
-## ✍️ 最近写了点啥
-
-<!-- BLOG-POST-LIST:START -->
-- [让机器带着情绪说话：一个情感引擎 ⊗ LLM 数字人的设计思路](https://wizardhehejun.github.io/blog/zero-emotion-engine/) <sub>· 2026-06-30</sub>
-- [给 AI 装上工程化中间层：一套五层 Claude Code Harness 的设计图解](https://wizardhehejun.github.io/blog/ai-harness-five-layers/) <sub>· 2026-06-25</sub>
-- [Claude Code 实战沉淀：从 Agent 到 Skill 的全景指南](https://wizardhehejun.github.io/blog/claude-code-notes/) <sub>· 2026-05-22</sub>
-- [博客模板：星屑 Stardust](https://wizardhehejun.github.io/blog/stardust/) <sub>· 2026-05-22</sub>
-- [我用 Astro + GitHub Pages 搭了这个博客](https://wizardhehejun.github.io/blog/building-this-blog/) <sub>· 2026-05-14</sub>
-<!-- BLOG-POST-LIST:END -->
-
-更多 → [**全部文章**](https://wizardhehejun.github.io/blog/) · [RSS](https://wizardhehejun.github.io/rss.xml)
-
 ---
 
 <p align="center">
