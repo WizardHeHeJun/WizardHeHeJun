@@ -109,8 +109,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=WizardHeHeJun&locale=zh&background=1E1B2E&border=4B3F72&stroke=4B3F72&ring=FF7BA5&fire=FF7BA5&currStreakNum=E6E6F0&sideNums=E6E6F0&currStreakLabel=FF7BA5&sideLabels=66CCFF&dates=9A9AB0" />
-    <img src="https://streak-stats.demolab.com?user=WizardHeHeJun&locale=zh&background=FFF7FB&border=F7C6D9&stroke=F7C6D9&ring=FF5D8F&fire=FF5D8F&currStreakNum=3A3A4A&sideNums=3A3A4A&currStreakLabel=FF5D8F&sideLabels=7C5CFF&dates=8B8B9B" alt="贡献连续记录" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=WizardHeHeJun&locale=zh&card_width=560&date_format=%5BY.%5Dn.j&disable_animations=true&background=1E1B2E&border=4B3F72&stroke=4B3F72&ring=FF7BA5&fire=FF7BA5&currStreakNum=E6E6F0&sideNums=E6E6F0&currStreakLabel=FF7BA5&sideLabels=66CCFF&dates=9A9AB0" />
+    <img src="https://streak-stats.demolab.com?user=WizardHeHeJun&locale=zh&card_width=560&date_format=%5BY.%5Dn.j&disable_animations=true&background=FFF7FB&border=F7C6D9&stroke=F7C6D9&ring=FF5D8F&fire=FF5D8F&currStreakNum=3A3A4A&sideNums=3A3A4A&currStreakLabel=FF5D8F&sideLabels=7C5CFF&dates=8B8B9B" alt="贡献连续记录" />
   </picture>
 </p>
 
