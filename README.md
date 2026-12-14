@@ -45,27 +45,27 @@
 <p align="center">
   <a href="https://github.com/WizardHeHeJun/Zero">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="Zero" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero&description_lines_count=3&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero&description_lines_count=3&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="Zero" />
     </picture>
   </a>
   <a href="https://github.com/WizardHeHeJun/Zero_MCP">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero_MCP&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero_MCP&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="Zero_MCP" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero_MCP&description_lines_count=3&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=Zero_MCP&description_lines_count=3&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="Zero_MCP" />
     </picture>
   </a>
   <br>
   <a href="https://github.com/WizardHeHeJun/AutoPlayQA">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=AutoPlayQA&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=AutoPlayQA&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="AutoPlayQA" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=AutoPlayQA&description_lines_count=3&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=AutoPlayQA&description_lines_count=3&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="AutoPlayQA" />
     </picture>
   </a>
   <a href="https://github.com/WizardHeHeJun/kng">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=kng&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=kng&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="kng" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=kng&description_lines_count=3&title_color=FF7BA5&text_color=E6E6F0&icon_color=66CCFF&bg_color=1E1B2E&border_color=4B3F72&locale=cn" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=WizardHeHeJun&repo=kng&description_lines_count=3&title_color=FF5D8F&text_color=3A3A4A&icon_color=7C5CFF&bg_color=FFF7FB&border_color=F7C6D9&locale=cn" alt="kng" />
     </picture>
   </a>
 </p>
